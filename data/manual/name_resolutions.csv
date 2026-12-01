@@ -1,0 +1,50 @@
+domain,original_company_name,cleaned_company_name,evidence_source,review_flag,notes
+phillydentistry.com,"Dr. Kenneth P. Cirka, DMD",Philadelphia Dentistry,JSON-LD Dentist.name + copyright,,Listing is the dentist's name; practice brand is Philadelphia Dentistry
+clarkoralsurgery.com,Clark Oral Surgery & Cosmetics,Clark Oral Surgery,JSON-LD Organization.name + copyright,,"'& Cosmetics' does not appear on the practice website"
+diehlfamilydental.com,Ramya Joshua,Diehl Family Dental,site title + copyright,,Listing is an individual dentist's name
+ismiledentalny.com,Ismile Dental Family Care,I Smile Dental,og:site_name + JSON-LD WebSite.name + copyright,,"Website consistently uses 'I Smile Dental'"
+openyourmouth.com,University Dental Arts Building,Main Street Dental,site text (About Main Street Dental) + copyright,name_review,"Listing name is the building; site brands the office 'Main Street Dental' (copyright 'Main Street Dental Center City') with Dr. Richard Eidelson"
+forsmilesonlydds.com,"Dr. Bryon Hollenberg, DDS For Smiles Only, Ltd.",For Smiles Only,site title,,Doctor name and legal suffix removed; brand verified in site title
+losandesdentista.com,Los Andes Dentistas,Los Andes Dentista,site title + site text,,"Website uses singular 'Los Andes Dentista' throughout"
+kleindentalny.com,"Dr. David Klein, DDS",Klein Dental,JSON-LD Dentist.name + site title,,
+familysmiledentalcenters.com,Dr. Adrian Fernandez,Family Smile Dental Center,og:site_name + JSON-LD Organization.name,,
+aplusfamilydentistry.com,Dr. Janice Doan,A+ Family Dentistry,site title + copyright,,
+queensprodentalcare.com,Hassan Alamzad,Queens Professional Dental Care,JSON-LD Dentist.name + copyright,,"Legal suffix P.C. dropped"
+cumminsdentalgroup.com,Dr. Shannon Cummins,Cummins Dental Group,JSON-LD Dentist.name + og:site_name,,
+parkvieworthodonticsandiego.com,Dr. Jose Castillo,Park View Orthodontics of San Diego,JSON-LD Organization.name + copyright,,"'of San Diego' is part of the registered brand, not an SEO suffix"
+northaustindentist.com,Dr. Logan Miller,North Austin Dentistry,JSON-LD Dentist.name + og:site_name,,
+jacksonvillecompletedentistry.com,"Wayne Barker, DDS",Jacksonville Complete Dentistry,og:site_name + JSON-LD WebSite.name,,
+dentalgroupofcalifornia.com,Ismail Ayman DDS,Dental Group of California,site text (Office Location block),,
+sacramentowestdental.com,Sacramento West Dental Office of Dr. Archana Wakode,Sacramento West Dental Office,site title + copyright,,
+colonialtowndental.com,Dr. Dhruv Patel,Colonialtown Dental,site title,,
+distinguishedsmile.com,Dental Associates,Lieberman and Barnett DDS,copyright (Lieberman and Barnett DDS PC),name_review,"Generic listing name; only practice identity on site is the professional entity of Drs. Lieberman and Barnett"
+dentalgroupny.com,"Dr. Benjamin V. Katayev, DDS",Dental Group NY,JSON-LD Dentist.name + og:site_name,,
+smilefamilydentists.com,Smile Family Dentist NYC :John Letizia DMD,Smile Family Dentist,JSON-LD LocalBusiness.name + og:site_name,,City suffix and doctor name removed
+townsenddental.com,Townsend Dental Clinic,Townsend & Townsend Dental Clinic,og:site_name + site title,,Website uses the full brand
+dentistry4children.net,"Dr. Kevin L. Boyd, DDS",Dentistry for Children,JSON-LD Organization.name + copyright,,
+theonewellnesscenter.com,Dr. Tatiana Suarez,The ONE Wellness Center,JSON-LD Organization.name + copyright,multi_service_center_review,"Integrative center (biological dentistry + medicine + aesthetics); dental practice led by Dr. Tatiana Suarez"
+westridgefamilydental.com,Alleruzzo Blanc & Miceli,West Ridge Family Dental,og:site_name + site title,,Listing name is the dentists' surnames
+passyunkdental.com,Michael Alharir,Passyunk Dental Group,site title + copyright,,
+nwaustinfamilydentistry.com,Rajashree Prasad,Northwest Austin Family Dentistry,JSON-LD Dentist.name + copyright,,
+drgarciafamilydentistry.com,Violeta Garcia-Lepore DDS Family Dentistry,Dr. Garcia Family Dentistry,site title,,
+oaklandparkdental.com,"Howard R Cunningham, DDS",Oakland Park Dental,site title,,
+drjasthi.com,Family & Cosmetic Dentistry,"Dr. Neeraja Jasthi, DMD",site title,,"Generic listing name; website identifies the practice by its dentist"
+plazadentalerie.com,richard wilcko,Plaza Dental Associates,JSON-LD Dentist.name + site title,,
+blancdentalstudio.com,"Dr. Christopher E. Roxas, DDS",Blanc Dental Studio,site title + copyright,,
+dentalcaresandiego.com,Dentist,Dental Care of San Diego,site title,,Generic listing name 'Dentist'
+colonialdentalcare.com,"Dr. Thai K La, DDS",Colonial Dental Care,og:site_name + copyright,,
+almajdalanidental.com,"Center of Cosmetic Dentistry - Mouhannad Almajdalani, D.D.S.","Mouhannad Almajdalani, DDS",JSON-LD Dentist.name + site title,name_review,"'Center of Cosmetic Dentistry' appears only in old patient reviews; website brands the practice by the dentist"
+sjfamilydentist.com,"Steve P. Trinh, DDS, PC",Santa Clara Dental,JSON-LD LocalBusiness.name + site title,,
+ramlaouidds.com,"Dr. Amal I. Ramlaoui, D.D.S.",Amal I. Ramlaoui DDS,JSON-LD WebSite.name + copyright,,
+alluvialdentalcenter.com,Dr. Andy Park DDS,Alluvial Dental Center,og:site_name + JSON-LD Organization.name,,
+lombardidentistry.com,Lombardi Dental Office: Eliff Laura DDS,Lombardi Dentistry,JSON-LD Dentist.name + site title,,
+dentaldelightdds.com,Dr. Miguel Reyes DDS -Dentist,Dental Delight,copyright + og:site_name,,
+torradodental.com,"Eduardo Torrado, DDS",Torrado Dental,JSON-LD Dentist.name + og:site_name,,
+lylebormandds.com,Borman Lyle DDS,Lyle B. Borman DDS,site title + copyright,,Listing used surname-first registry order
+centralparkdentists.com,Levingart Garry DDS,LivingArt Dentistry,og:site_name + JSON-LD Organization.name,,
+delaneyparkdentistry.com,Simpson Scott T DMD,Delaney Park Dentistry,site title + copyright,,
+brooklyndental.com,Brooklyn Dental,Advanced Dental Care of NYC,og:site_name + JSON-LD WebSite.name,name_review,"Google listing says 'Brooklyn Dental' but the website (matched to the listing by phone/ZIP) brands as 'Advanced Dental Care of NYC'"
+centerforcosmeticdentist.com,"Paul I. Sussman, D.M.D",Center for Cosmetic Dentistry,JSON-LD Dentist.name + copyright,,
+inwoodvillagedental.com,Davina Prida,Inwood Village Dental,og:site_name + JSON-LD Dentist.name,,
+drpatelfamilydentistry.com,"Dr. Tarak C. Patel, DDS","Tarak Patel, DDS",site title + location block,,"Doctor-named practice; website form of the name used"
+cmgordondds.com,"Colleen M. Gordon, DDS.",Dr. Colleen M. Gordon,copyright + site title,,"Doctor-named practice; website form of the name used"

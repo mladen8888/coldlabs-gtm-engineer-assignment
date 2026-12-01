@@ -1,0 +1,33 @@
+{
+  "snapshot_kind": "post-collection consolidation of existing Part 5 Google Maps observations",
+  "market_unique_place_ids": 945,
+  "rating_bands": {
+    "4_or_above": 840,
+    "below_4": 93,
+    "unknown": 12
+  },
+  "observations_from": "2026-12-01T11:19:52.631364+00:00",
+  "observations_to": "2026-12-01T12:17:47.352022+00:00",
+  "candidate_companies": 99,
+  "matched_low_rating_candidates": 61,
+  "locally_ranked_candidates": 61,
+  "historical_complete_leads": 52,
+  "optimized_complete_leads": 51,
+  "incomplete_leads": 48,
+  "newly_complete_domains": [],
+  "no_longer_complete_domains": [
+    "clarkoralsurgery.com"
+  ],
+  "complete_leads_with_changed_competitor_picks": 35,
+  "complete_lead_competitor_pairs": 153,
+  "complete_lead_pairs_same_zip": 36,
+  "complete_lead_pairs_other_zip": 117,
+  "paid_api_calls": 0,
+  "additional_cost_usd": 0,
+  "limits": [
+    "Part 5 source coverage is sampled, not a complete market census.",
+    "The snapshot is historical; the live command uses fresh or time-limited cached observations.",
+    "ZIP is a lookup/grouping field; actual distance controls eligibility across ZIP boundaries.",
+    "Qualification and review evidence are inherited from the verified campaign inputs."
+  ]
+}

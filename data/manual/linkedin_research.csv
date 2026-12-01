@@ -1,0 +1,14 @@
+domain,query,result,linkedin_url,evidence_url,searched_at,notes
+kleindentalny.com,"""Klein Dental"" New York linkedin company (allowed_domains=linkedin.com)",no_company_page_in_results,,,2026-12-01,Only personal /in/ profiles of unrelated Klein dentists returned
+ddsdentalcenter.com,"site:linkedin.com/company ""DDS Dental Center"" Jacksonville",no_company_page_in_results,,,2026-12-01,Only unrelated company (Planet DDS)
+allentowndentalassociates.com,"site:linkedin.com/company ""Allentown Dental Associates""",no_company_page_in_results,,https://www.lvhn.org/locations/allentown-dental-associates,2026-12-01,Practice appears in Lehigh Valley Health Network location directory (see quality flag)
+pasadenafamilydentistry.com,"site:linkedin.com/company ""Pasadena Family Dentistry"" Texas",no_company_page_in_results,,,2026-12-01,
+newbroadwaydental.com,"site:linkedin.com/company ""New Broadway Dental""",no_company_page_in_results,,,2026-12-01,
+drgeorgedental.com,"site:linkedin.com/company ""George Dental"" Reading PA",no_company_page_in_results,,,2026-12-01,
+zarnidental.com,"site:linkedin.com/company ""Zarni Dental""",no_company_page_in_results,,,2026-12-01,
+clarkoralsurgery.com,"site:linkedin.com/company ""Clark Oral Surgery""",no_company_page_in_results,,,2026-12-01,Similar-name practices in OR/ID ignored
+diehlfamilydental.com,"site:linkedin.com/company ""Diehl Family Dental""",no_company_page_in_results,,,2026-12-01,
+boyleheightsdentalcare.com,"site:linkedin.com/company ""Boyle Heights Dental Care""",no_company_page_in_results,,https://startpage.mapquest.com/us/california/boyle-heights-dental-care-365635164,2026-12-01,MapQuest listing marks the practice closed (see quality flag)
+flaglerdentalcare.com,"site:linkedin.com/company ""Flagler Dental Care"" Miami",no_company_page_in_results,,,2026-12-01,
+yurovskydental.com,"site:linkedin.com/company ""Yurovsky Dental""",recall_control_missed,https://www.linkedin.com/company/yurovsky-dental/,,2026-12-01,Recall control: page IS linked from the practice website but the search index did not return it
+hermosadentalchicago.com,"""Hermosa Dental Clinic"" Chicago linkedin (allowed_domains=linkedin.com)",recall_control_missed,https://www.linkedin.com/company/hermosa-dental-clinic-chicago,,2026-12-01,Recall control: page IS linked from the practice website but the search index did not return it

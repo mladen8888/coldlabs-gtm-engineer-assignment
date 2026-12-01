@@ -1,0 +1,26 @@
+{
+  "source": "Apify account usage endpoint, read before and after each phase; cost_usd is the measured difference",
+  "phases": [
+    {
+      "phase": "pilot (5 practices) + fresh 4-column test (3 rows)",
+      "cost_usd": 1.3728
+    },
+    {
+      "phase": "between phases (free metadata reads only; Apify-side settlement)",
+      "cost_usd": 0.0361
+    },
+    {
+      "phase": "serpdata live validation (7 places, 106 reviews)",
+      "cost_usd": 0.0009
+    },
+    {
+      "phase": "production: 99 rows + 3 finishing passes",
+      "cost_usd": 4.7418
+    }
+  ],
+  "part5_total_usd": 6.1516,
+  "approved_limit_validation_plus_production_usd": 7.3,
+  "spent_validation_plus_production_usd": 4.7427,
+  "anthropic_api_cost_usd": 0.0,
+  "recorded_at": "2026-12-01"
+}

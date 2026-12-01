@@ -1,0 +1,31 @@
+{
+  "unique_domains_verified": 495,
+  "access_status": {
+    "accessible": 349,
+    "robots_unavailable_not_fetched": 32,
+    "dns_failure": 16,
+    "blocked_http_403": 67,
+    "js_required_or_empty": 19,
+    "blocked_http_503": 2,
+    "http_404": 6,
+    "http_409": 2,
+    "parked_or_inactive": 1,
+    "blocked_http_200": 1
+  },
+  "robots_status": {
+    "robots_parsed": 360,
+    "robots_404_allow_all": 36,
+    "robots_unreachable": 32,
+    "dns_failure": 16,
+    "robots_403_allow_all": 41,
+    "robots_406_allow_all": 1,
+    "robots_409_allow_all": 2,
+    "robots_soft404_allow_all": 7
+  },
+  "cached_http_requests_total": 2889,
+  "listings_on_shared_hosts_skipped": {
+    "shared_or_directory_host": 40
+  },
+  "user_agent": "Mozilla/5.0 (compatible; DentalPracticeVerifier/2.0; business verification)",
+  "paid_api_calls": 0
+}

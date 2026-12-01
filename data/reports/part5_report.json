@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-01T12:18:46Z",
+  "command": "/enrich-dental-leads data/processed/part5_input.csv data/processed/part5_output.csv",
+  "provider": "Apify actor compass/crawler-google-places (pay per event)",
+  "practices_processed": 99,
+  "status_counts": {
+    "processed": 97,
+    "listing_not_found": 2
+  },
+  "listing_matches": 97,
+  "match_methods": {
+    "domain+zip+city": 94,
+    "none": 2,
+    "name_no_website+zip": 1,
+    "name_no_website+zip+city": 1,
+    "domain+zip": 1
+  },
+  "with_3_to_5_negative_reviews": 83,
+  "negative_review_count_distribution": {
+    "0": 4,
+    "1": 6,
+    "2": 6,
+    "3": 5,
+    "4": 6,
+    "5": 72
+  },
+  "with_3_competitors": 61,
+  "final_campaign_leads": 52,
+  "incomplete_leads": 47,
+  "incomplete_reasons": {
+    "only_0_eligible_competitors_within_10mi": 36,
+    "current_rating_4.9_not_below_4": 10,
+    "current_rating_4.8_not_below_4": 7,
+    "current_rating_4.7_not_below_4": 7,
+    "only_1_negative_reviews_with_text": 6,
+    "only_2_negative_reviews_with_text": 6,
+    "current_rating_5.0_not_below_4": 3,
+    "current_rating_4.6_not_below_4": 3,
+    "listing_not_found": 2,
+    "only_0_negative_reviews_with_text": 2,
+    "current_rating_4.3_not_below_4": 2,
+    "current_rating_4.5_not_below_4": 1,
+    "current_rating_4.0_not_below_4": 1,
+    "current_rating_4.1_not_below_4": 1,
+    "unresolved_flag": 1,
+    "current_rating_4.4_not_below_4": 1
+  },
+  "target_met_50": true,
+  "flag_resolutions": {
+    "boyleheightsdentalcare.com:third_party_directory_shows_closed": "auto_part5_operational",
+    "almajdalanidental.com:name_review": "non_material",
+    "oaklandparkdental.com:shared_tracking_phone": "auto_part5_listing",
+    "theonewellnesscenter.com:multi_service_center_review": "resolved",
+    "townsenddental.com:shared_tracking_phone": "auto_part5_listing",
+    "distinguishedsmile.com:name_review": "non_material",
+    "brooklyndental.com:name_review": "non_material",
+    "gertsdental.com:name_not_verbatim_on_website": "non_material",
+    "cmgordondds.com:shared_tracking_phone": "auto_part5_listing",
+    "rochester-area-dentist.com:name_not_verbatim_on_website": "non_material",
+    "allentowndentalassociates.com:possible_health_network_affiliation_review": "unresolved",
+    "openyourmouth.com:name_review": "non_material",
+    "inwoodvillagedental.com:shared_tracking_phone": "auto_part5_listing"
+  },
+  "api_usage_from_run_logs": {
+    "invocations": 14,
+    "paid_actor_runs": 265,
+    "cache_hits": 847,
+    "charged_events": {
+      "place-scraped": 1038,
+      "apify-actor-start": 704,
+      "place-details-scraped": 7,
+      "review-scraped": 933,
+      "filter-applied": 1290,
+      "review": 436
+    },
+    "cost_usd": 6.0759,
+    "logs": [
+      "data/processed/part5_fresh_output_work/usage_log.jsonl",
+      "data/processed/part5_output_work/usage_log.jsonl",
+      "data/processed/part5_pilot_output_work/usage_log.jsonl"
+    ],
+    "anthropic_api_cost_usd": 0.0
+  },
+  "apify_account_usage_measured": {
+    "source": "Apify account usage endpoint, read before and after each phase; cost_usd is the measured difference",
+    "phases": [
+      {
+        "phase": "pilot (5 practices) + fresh 4-column test (3 rows)",
+        "cost_usd": 1.3728
+      },
+      {
+        "phase": "between phases (free metadata reads only; Apify-side settlement)",
+        "cost_usd": 0.0361
+      },
+      {
+        "phase": "serpdata live validation (7 places, 106 reviews)",
+        "cost_usd": 0.0009
+      },
+      {
+        "phase": "production: 99 rows + 3 finishing passes",
+        "cost_usd": 4.7418
+      }
+    ],
+    "part5_total_usd": 6.1516,
+    "approved_limit_validation_plus_production_usd": 7.3,
+    "spent_validation_plus_production_usd": 4.7427,
+    "anthropic_api_cost_usd": 0.0,
+    "recorded_at": "2026-12-01"
+  },
+  "outputs": [
+    "data/processed/part5_output.csv",
+    "data/processed/part5_audit.csv",
+    "data/processed/final_leads.csv",
+    "data/processed/incomplete_leads.csv"
+  ]
+}

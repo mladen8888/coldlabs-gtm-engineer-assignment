@@ -1,0 +1,35 @@
+{
+  "input_records": 57309,
+  "screening_status": {
+    "needs_verification": 130,
+    "screened": 531,
+    "needs_enrichment": 56646,
+    "rejected": 2
+  },
+  "rejection_reasons": {
+    "outside_target_geography": 2
+  },
+  "verification_flags": {
+    "potential_chain_or_dso": 1019,
+    "more_than_3_observed_locations": 116,
+    "uncertain_dental_category": 15,
+    "potential_non_clinical_business": 28
+  },
+  "missing_data_reasons": {
+    "no_confirmed_company_website": 5,
+    "missing_state": 2,
+    "website_not_found": 56639,
+    "google_listing_not_verified": 56639
+  },
+  "priority_candidates": 531,
+  "fully_verified_practices": 0,
+  "rating_distribution": {
+    "below_4": 670,
+    "unknown": 56639
+  },
+  "source_distribution": {
+    "Google Maps": 635,
+    "Google Maps + NPPES": 35,
+    "NPPES": 56639
+  }
+}

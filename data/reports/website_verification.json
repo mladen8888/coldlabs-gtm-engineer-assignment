@@ -1,0 +1,11 @@
+{
+  "total_candidates": 531,
+  "batch_processed": 100,
+  "total_website_checks": 100,
+  "accessible_websites": 46,
+  "manual_website_checks_required": 54,
+  "dso_evidence_flagged": 2,
+  "ownership_evidence_found": 12,
+  "location_evidence_found": 11,
+  "fully_qualified": 0
+}

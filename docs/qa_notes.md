@@ -1,0 +1,8 @@
+# QA and refactor notes
+
+- Historical Part 5 production output and cost report are preserved in `data/processed` and `data/reports`. The submitted result is the offline, table-driven rematch in `deliverables`.
+- Shared market index built from cached Compass business observations, deduplicated by Place ID and latest timestamp. No reviewer profiles or raw HTML are exported in the market table.
+- Corrected specialist relevance, owner-name/SEO name tails, website-host preservation and ZIP-crossing distance logic. The oral-surgery row lost its three inappropriate general-dental competitors and was withheld; 51 remain.
+- Fixed two repeatability/cost risks: summary finalization previously could repeat paid fetches (especially `--refresh`), and the budget guard previously reserved an estimated cost smaller than the actor's actual requested ceiling. The refactored command saves a fetch state, reserves the provider ceiling, and blocks further paid requests if charge outcome is uncertain.
+- Offline cache provenance check: all 244 selected review IDs were found under the correct matched Place ID with matching reviewer label, rating, date and summary text hash; no newer unaccounted substantive negative reviews were found in the collected cached review data. Sample summaries were read against their source text. This does not independently establish completeness beyond provider coverage or legal ownership.
+- Test results are based on the local Python environment, with the project's existing `tldextract` version; fresh API execution of the refactor was not performed. The earlier, pre-refactor command was tested live on a fresh four-column input according to the original run records.

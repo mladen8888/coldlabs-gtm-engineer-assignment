@@ -1,0 +1,155 @@
+{
+  "generated_at": "2026-12-01T10:51:02Z",
+  "input_file": "data/processed/qualified_leads.csv",
+  "input_record_count": 99,
+  "output_record_count": 99,
+  "records_removed": 0,
+  "company_names": {
+    "modified": 64,
+    "unchanged": 35,
+    "by_method": {
+      "unchanged": 35,
+      "website_brand_resolution": 49,
+      "rule_cleaning": 15
+    },
+    "website_brand_resolutions_verified_on_site": 49
+  },
+  "domains": {
+    "normalized_from_website_url": 99,
+    "already_root_domain": 0,
+    "matching_part2_domain": 97,
+    "updated_to_redirect_target": 2,
+    "normalization": "tldextract with bundled Public Suffix List (offline)"
+  },
+  "linkedin": {
+    "verified_company_pages": 6,
+    "left_blank": 93,
+    "coverage_pct": 6.1,
+    "status_counts": {
+      "not_found": 93,
+      "verified_official_website_link": 6
+    },
+    "verification_method": "company page linked from the practice's own website (cached HTML), slug matched to practice brand/domain",
+    "website_links_rejected": {
+      "personal_profiles": 5,
+      "unrelated_company_pages": 1
+    },
+    "web_search": {
+      "queries_run": 13,
+      "company_pages_found": 0,
+      "recall_controls_missed": 2,
+      "conclusion": "search index did not return either of 2 known, website-linked LinkedIn company pages; further searches stopped as unreliable. LinkedIn itself was not fetched (robots policy).",
+      "log": "data/manual/linkedin_research.csv"
+    }
+  },
+  "geographic_fields_corrected": {
+    "city": 0,
+    "state": 0,
+    "zip": 0,
+    "total": 0
+  },
+  "duplicate_records_identified": 0,
+  "duplicate_checks": {
+    "company_id": 0,
+    "place_id": 0,
+    "domain": 0,
+    "name_city": 0,
+    "linkedin_url": 0
+  },
+  "remaining_quality_flags": {
+    "records_with_flags": 13,
+    "flag_counts": {
+      "third_party_directory_shows_closed": 1,
+      "name_review": 4,
+      "shared_tracking_phone": 4,
+      "multi_service_center_review": 1,
+      "name_not_verbatim_on_website": 2,
+      "possible_health_network_affiliation_review": 1
+    }
+  },
+  "rating_distribution": {
+    "buckets": {
+      "1.0-1.9": 4,
+      "2.0-2.9": 4,
+      "3.0-3.4": 28,
+      "3.5-3.9": 63
+    },
+    "min": 1.0,
+    "max": 3.9,
+    "mean": 3.43
+  },
+  "source_distribution": {
+    "Google Maps": 14,
+    "Google Maps + NPPES": 85
+  },
+  "state_distribution": {
+    "CA": 26,
+    "FL": 14,
+    "IL": 11,
+    "NY": 27,
+    "PA": 15,
+    "TX": 6
+  },
+  "api_calls_and_costs": {
+    "paid_api_calls": 0,
+    "script_network_requests": 0,
+    "evidence_source": "cached website HTML (rebuilt_from_page_cache)",
+    "manual_web_searches": 13,
+    "manual_web_search_cost_usd": 0.0,
+    "total_cost_usd": 0.0,
+    "note": "web searches ran through the assistant's built-in search tool (no project API key, no per-call charge to the project)"
+  },
+  "validation": {
+    "all_passed": true,
+    "checks": {
+      "one_row_per_company": {
+        "passed": true,
+        "detail": "99 rows, duplicate hits {'company_id': 0, 'place_id': 0, 'domain': 0, 'name_city': 0, 'linkedin_url': 0}"
+      },
+      "required_fields_present": {
+        "passed": true,
+        "detail": "{'company_name': 0, 'domain': 0, 'city': 0, 'state': 0, 'zip': 0, 'source': 0, 'google_rating': 0}"
+      },
+      "names_clean": {
+        "passed": true,
+        "detail": ""
+      },
+      "domains_root_only": {
+        "passed": true,
+        "detail": ""
+      },
+      "linkedin_verified_company_or_blank": {
+        "passed": true,
+        "detail": ""
+      },
+      "zip_format": {
+        "passed": true,
+        "detail": ""
+      },
+      "states_allowed": {
+        "passed": true,
+        "detail": ""
+      },
+      "ratings_below_4": {
+        "passed": true,
+        "detail": ""
+      },
+      "source_preserved": {
+        "passed": true,
+        "detail": ""
+      },
+      "qualified_status": {
+        "passed": true,
+        "detail": ""
+      },
+      "practice_domain_verified": {
+        "passed": true,
+        "detail": ""
+      },
+      "no_fabrication": {
+        "passed": true,
+        "detail": ""
+      }
+    }
+  }
+}

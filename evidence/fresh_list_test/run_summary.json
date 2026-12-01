@@ -1,0 +1,44 @@
+{
+  "rows": 3,
+  "statuses": {
+    "listing_closed": 1,
+    "processed": 2
+  },
+  "with_3plus_reviews": 1,
+  "with_3_competitors": 2,
+  "summaries_pending": 0,
+  "audit_flags": {
+    "insufficient_reviews": 1,
+    "insufficient_competitors": 0,
+    "review_window_truncated": 0,
+    "rating_not_below_4": 1
+  },
+  "invocations": [
+    {
+      "finished_at": "2026-12-01T13:11:02Z",
+      "paid_runs": 7,
+      "cache_hits": 0,
+      "charged_events": {
+        "place-scraped": 24,
+        "apify-actor-start": 20,
+        "filter-applied": 40
+      },
+      "cost_usd_this_invocation": 0.1409,
+      "pricing_tier": "FREE"
+    },
+    {
+      "finished_at": "2026-12-01T13:11:13Z",
+      "paid_runs": 0,
+      "cache_hits": 0,
+      "charged_events": {},
+      "cost_usd_this_invocation": 0.0,
+      "pricing_tier": "FREE"
+    }
+  ],
+  "total_paid_runs": 7,
+  "total_cost_usd": 0.1409,
+  "flags_used": [
+    "--max-cost-usd 1.50"
+  ],
+  "sanitization": "Reviewer names, review IDs, review URLs and review dates removed; raw review text and provider cache not included; no account or credit data."
+}

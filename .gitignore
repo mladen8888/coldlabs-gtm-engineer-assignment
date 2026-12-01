@@ -1,0 +1,30 @@
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Environments, caches, temporary files
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*_work/
+*.tmp
+data/raw/
+data/cache/
+
+# data/processed: publish only the files read by the offline tests and scripts/rebuild_market.py
+data/processed/*
+!data/processed/cleaned_enriched_leads.csv
+!data/processed/enrichment_audit.csv
+!data/processed/final_leads.csv
+!data/processed/final_rejected_leads.csv
+!data/processed/part5_audit.csv
+!data/processed/part5_output.csv
+!data/processed/qualified_leads.csv
+!data/processed/unverified_leads.csv
+!data/processed/verified_qualification.csv
+
+# Raw fresh-list run outputs (contain reviewer names); sanitized copies are in evidence/fresh_list_test/
+tests/fresh_*

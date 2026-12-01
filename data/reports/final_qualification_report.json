@@ -1,0 +1,135 @@
+{
+  "generated_by": "scripts/final_qualification.py",
+  "record_counts": {
+    "initial_raw_records": 58381,
+    "raw_google_maps_listings": 670,
+    "raw_nppes_organization_records": 57711,
+    "post_deduplication_records": 57309,
+    "duplicates_removed_stage1": 1072
+  },
+  "evaluation": {
+    "listings_evaluated": 670,
+    "listings_evaluated_by_screening_status": {
+      "screened": 531,
+      "needs_verification": 130,
+      "rejected": 2,
+      "needs_enrichment": 7
+    },
+    "unique_companies_evaluated": 528,
+    "nppes_organization_records_linked_to_evaluated_listings": 439,
+    "records_not_yet_evaluated": 56639,
+    "records_not_yet_evaluated_note": "NPPES-only organization records without a website or Google listing; not evaluated (no website/ownership evidence available without enrichment)"
+  },
+  "results_listing_level": {
+    "qualified": 99,
+    "rejected": 349,
+    "unverified": 222
+  },
+  "results_company_level": {
+    "qualified_companies": 99,
+    "unverified_companies": 222,
+    "rejected_companies": 207,
+    "rejected_duplicate_listings_of_qualified_or_unverified_companies": 18
+  },
+  "rejection_reasons_listing_level": {
+    "non_independent_or_non_practice_entity": 179,
+    "more_than_three_locations": 83,
+    "dso_or_chain_affiliation": 48,
+    "no_legitimate_website": 19,
+    "duplicate_listing_of_represented_company": 18,
+    "outside_target_geography": 2
+  },
+  "rejection_reasons_company_level": {
+    "non_independent_or_non_practice_entity": 122,
+    "more_than_three_locations": 51,
+    "no_legitimate_website": 19,
+    "dso_or_chain_affiliation": 13,
+    "outside_target_geography": 2
+  },
+  "unverified_primary_blockers": {
+    "website could not be checked automatically": 102,
+    "independent dentist-led ownership not evidenced on website or NPPES": 88,
+    "website reachable but little dental content; confirm it belongs to the practice": 14,
+    "website is on a free site-builder subdomain": 6,
+    "website reachable but phone/ZIP/name do not match the listing": 6,
+    "total location count not established from website": 3,
+    "website contains possible affiliation language": 1,
+    "category suggests medical clinic/health center; confirm it is a private dental practice": 1,
+    "website DNS resolved on recheck but crawl failed": 1
+  },
+  "qualified_source_distribution": {
+    "Google Maps + NPPES": 85,
+    "Google Maps": 14
+  },
+  "qualified_location_count_distribution": {
+    "1": 56,
+    "2": 32,
+    "3": 11
+  },
+  "qualified_ownership_evidence_type": {
+    "dentist_led (NPPES authorized official is the practice dentist)": 65,
+    "independent (explicit statement on website)": 4,
+    "dentist_led (owner/founder dentist named on website)": 20,
+    "dentist_led (dentist-named professional entity; dentist featured on website)": 10
+  },
+  "qualified_state_distribution": {
+    "FL": 14,
+    "PA": 15,
+    "TX": 6,
+    "NY": 27,
+    "CA": 26,
+    "IL": 11
+  },
+  "website_access_status_unique_domains": {
+    "accessible": 349,
+    "robots_unavailable_not_fetched": 32,
+    "dns_failure": 16,
+    "blocked_http_403": 67,
+    "js_required_or_empty": 19,
+    "blocked_http_503": 2,
+    "http_404": 6,
+    "http_409": 2,
+    "parked_or_inactive": 1,
+    "blocked_http_200": 1
+  },
+  "verification_methods": {
+    "Google Maps listing data": 670,
+    "NPPES NPI registry linkage": 387,
+    "NPPES authorized-official record (local bulk file, Nov 2026)": 136,
+    "Stage-1 screening": 670,
+    "automated website crawl (robots.txt respected, RFC 9309)": 630,
+    "manual web research: web search (third-party directories)": 7
+  },
+  "api_usage_and_costs": {
+    "paid_api_calls": 0,
+    "estimated_cost_usd": 0.0,
+    "website_http_requests_cached": 2889,
+    "notes": "Only free sources used in Part 2: existing Google Maps export, NPPES public file, direct HTTP requests to practice websites, and free web search for manual research. Cost of the original Google Maps scrape (Part 1) is not recorded in this repository. Manual research: 7 companies researched with free web search (recorded in data/manual/research_overrides.csv).",
+    "manual_web_searches": 7
+  },
+  "record_type_definitions": {
+    "listing": "one Google Maps place (place_id); unit of verified_qualification.csv",
+    "organization_record": "one NPPES organization NPI (Entity Type 2); linked to listings via phone/address/name rules",
+    "unique_company": "listings grouped by shared practice domain, non-tracking phone, or name-supported NPI; unit of qualified_leads.csv and unverified_leads.csv"
+  },
+  "data_limitations": [
+    "Candidate pool is the 670-listing Google Maps scrape, which was restricted to practices rated below 4.0; 56,639 NPPES-only organization records have no website or Google listing and were not evaluated.",
+    "Website evidence is automated: up to 8 pages per site (16 for unresolved ownership), static HTML only. Sites returning HTTP 403/503, bot challenges (HTTP 202 on robots.txt) or JavaScript-only content were not bypassed; those companies are 'unverified', not rejected.",
+    "Independence is business-level evidence (owner/founder statement, explicit independence statement, NPPES authorized official who is the featured dentist, or dentist-named professional entity), not a legal ownership search. Undisclosed DSO management agreements cannot be ruled out.",
+    "Location counts are lower bounds from the website (street+ZIP addresses, location pages, self-described location counts), Google listings and NPPES records sharing the phone; qualified counts require at least one address on the practice website.",
+    "Operating status relies on Google 'permanentlyClosed/temporarilyClosed' flags plus a live website; Google 'businessStatus=closed' in the export means closed at scrape time and is not a closure signal.",
+    "Some Google listings use shared toll-free call-tracking numbers; those were excluded from matching and flagged in qualification_notes.",
+    "NPPES data is the November 2026 public file; authorized-official titles are self-reported."
+  ],
+  "verification_methods_description": {
+    "automated website crawl": "robots.txt per RFC 9309, identified UA, cached, rate limited",
+    "NPPES linkage": "phone+address, phone+name>=0.6, address+name>=0.85, name/DBA+ZIP>=0.85, website phone+ZIP",
+    "NPPES authorized official": "official is a dentist or owner-titled and is the dentist featured on the site",
+    "manual web research": "free web search for blocked sites; every finding stored with source URLs",
+    "deduplication": "union-find over practice domain, non-tracking phone (name-supported) and NPI"
+  },
+  "reconciliation": {
+    "listings_evaluated == qualified + rejected + unverified listings": true,
+    "post_dedup_records == evaluated + not_yet_evaluated": true
+  }
+}

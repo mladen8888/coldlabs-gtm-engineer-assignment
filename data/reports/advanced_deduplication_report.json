@@ -1,0 +1,16 @@
+{
+  "statistics": {
+    "input_records": 57578,
+    "additional_cross_source_matches": 10,
+    "additional_within_source_matches": 259,
+    "additional_duplicates_removed": 269,
+    "remaining_records": 57309,
+    "manual_review_pairs": 13207,
+    "cross_source_manual_review_pairs": 452
+  },
+  "source_distribution": {
+    "Google Maps": 635,
+    "Google Maps + NPPES": 35,
+    "NPPES": 56639
+  }
+}
